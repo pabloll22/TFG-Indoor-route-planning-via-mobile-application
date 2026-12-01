@@ -21,8 +21,7 @@ An end-to-end indoor positioning and navigation ecosystem designed to bring GPS-
 
 | Dashboard & Roles | Indoor Map & A* Routing | Academic Schedule Sync |
 | :---: | :---: | :---: |
-| <img width="240" alt="Dashboard-Alumno" src="https://github.com/user-attachments/assets/883e33f6-9b07-47f2-a650-22fa4ea9e80f" /> | <img width="240" alt="Buscador-Iniciar Ruta" src="https://github.com/user-attachments/assets/acf63449-b813-4d50-80d7-745ddf5684ac" />
- | <img width="240" alt="Mis Clases (Horario)" src="https://github.com/user-attachments/assets/4c9fb916-28f8-4025-83f9-b2260bbaff1a" />|
+| <img width="240" alt="Dashboard-Alumno" src="https://github.com/user-attachments/assets/883e33f6-9b07-47f2-a650-22fa4ea9e80f" /> | <img width="240" alt="Buscador-Iniciar Ruta" src="https://github.com/user-attachments/assets/acf63449-b813-4d50-80d7-745ddf5684ac" /> | <img width="240" alt="Mis Clases (Horario)" src="https://github.com/user-attachments/assets/4c9fb916-28f8-4025-83f9-b2260bbaff1a" /> |
 
 ---
 
